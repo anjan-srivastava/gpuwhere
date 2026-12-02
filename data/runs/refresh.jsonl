@@ -188,3 +188,5 @@
 {"counts":{"changed":0,"failed":0,"new":0,"packages":28,"price_rows":0,"retired":0,"stale":0,"unchanged":28},"duration_sec":1.16,"error":null,"job":"pricing","provider":"hyperstack","status":"ok","ts":"2026-11-30T00:02:30Z"}
 {"counts":{"matched_skus":28,"observations":28,"skipped":0,"unmatched":0,"written":1},"duration_sec":1.76,"error":null,"job":"availability","provider":"jarvislabs","status":"ok","ts":"2026-12-01T00:00:25Z"}
 {"counts":{"matched_skus":6,"observations":6,"skipped":0,"unmatched":0,"written":1},"duration_sec":3.21,"error":null,"job":"availability","provider":"nxtgen","status":"ok","ts":"2026-12-01T00:00:28Z"}
+{"counts":{"matched_skus":28,"observations":28,"skipped":0,"unmatched":0,"written":1},"duration_sec":2.19,"error":null,"job":"availability","provider":"jarvislabs","status":"ok","ts":"2026-12-02T00:00:24Z"}
+{"counts":{"matched_skus":6,"observations":6,"skipped":0,"unmatched":0,"written":1},"duration_sec":3.28,"error":null,"job":"availability","provider":"nxtgen","status":"ok","ts":"2026-12-02T00:00:28Z"}
