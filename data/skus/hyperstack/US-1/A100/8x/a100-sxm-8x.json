@@ -17,8 +17,8 @@
   "disk_type": null,
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 1.6,
-      "usd_per_vm_hr": 12.8
+      "usd_per_gpu_hr": 1.75,
+      "usd_per_vm_hr": 14.0
     },
     "committed": []
   },
@@ -31,12 +31,12 @@
     {
       "url": "https://www.hyperstack.cloud/gpu-pricing",
       "kind": "page",
-      "fetched_at": "2026-11-30"
+      "fetched_at": "2026-12-02"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-11-30",
-  "notes": "Provider plan: NVIDIA A100 SXM 8x. Billed per GPU-hour ($1.6); the 8x package is 8 × that rate. Region and shapes from the signed-in console (2026-11-09); the price list is global. Outside India: no India data residency; consider only for burst/non-regulated workloads.",
+  "verified_at": "2026-12-02",
+  "notes": "Provider plan: NVIDIA A100 SXM 8x. Billed per GPU-hour ($1.75); the 8x package is 8 × that rate. Region and shapes from the signed-in console (2026-11-09); the price list is global. Outside India: no India data residency; consider only for burst/non-regulated workloads.",
   "availability": {
     "last_observed_at": null,
     "available_vms": null,

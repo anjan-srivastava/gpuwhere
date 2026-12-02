@@ -40,11 +40,11 @@
     {
       "url": "https://speedcloud.nxtgen.com/aiinstances.html",
       "kind": "page",
-      "fetched_at": "2026-11-30"
+      "fetched_at": "2026-12-02"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-11-30",
+  "verified_at": "2026-12-02",
   "form_factor": "sxm",
   "notes": "Modelled on the 8x shape (one HGX node) so the offering is visible; not separately rentable.",
   "billing_model": null,
