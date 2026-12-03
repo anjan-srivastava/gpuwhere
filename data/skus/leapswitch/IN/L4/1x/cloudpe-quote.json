@@ -41,11 +41,11 @@
     {
       "url": "https://leapswitch.com/gpu-cloud/",
       "kind": "page",
-      "fetched_at": "2026-12-02"
+      "fetched_at": "2026-12-03"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-02",
+  "verified_at": "2026-12-03",
   "form_factor": "pcie",
   "notes": "L4 is offered via CloudPe; price not listed on the Leapswitch GPU page.",
   "billing_model": null,
