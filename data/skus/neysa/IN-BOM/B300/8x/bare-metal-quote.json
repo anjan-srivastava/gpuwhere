@@ -40,11 +40,11 @@
     {
       "url": "https://neysa.ai/pricing/",
       "kind": "page",
-      "fetched_at": "2026-12-03"
+      "fetched_at": "2026-12-05"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-03",
+  "verified_at": "2026-12-05",
   "form_factor": "sxm",
   "notes": "Page lists total node GPU memory as 2,304 GB.",
   "billing_model": null,

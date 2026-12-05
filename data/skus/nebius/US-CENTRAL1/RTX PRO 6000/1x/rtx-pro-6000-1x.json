@@ -36,17 +36,17 @@
     {
       "url": "https://nebius.com/prices",
       "kind": "page",
-      "fetched_at": "2026-12-03"
+      "fetched_at": "2026-12-05"
     },
     {
       "url": "https://api.nebius.cloud/billing/v1alpha1/spot-price?pageSize=100",
       "kind": "api",
-      "fetched_at": "2026-12-03"
+      "fetched_at": "2026-12-05"
     }
   ],
   "confidence": "high",
-  "verified_at": "2026-12-03",
-  "notes": "Provider plan: NVIDIA RTX PRO 6000 1x. Per GPU-hour on-demand; vCPU/RAM are per GPU. Region and shape list from the signed-in capacity dashboard (2026-11-09); the price list is per platform. Outside India: no India data residency; consider only for burst/non-regulated workloads. Spot 1.49 USD/GPU-hr from Nebius' public spot-price API (snapshot 2026-12-02T23:59:02.409553Z); preemptible and dynamic — an observation, not a rate card.",
+  "verified_at": "2026-12-05",
+  "notes": "Provider plan: NVIDIA RTX PRO 6000 1x. Per GPU-hour on-demand; vCPU/RAM are per GPU. Region and shape list from the signed-in capacity dashboard (2026-11-09); the price list is per platform. Outside India: no India data residency; consider only for burst/non-regulated workloads. Spot 1.49 USD/GPU-hr from Nebius' public spot-price API (snapshot 2026-12-05T00:00:57.482107Z); preemptible and dynamic — an observation, not a rate card.",
   "availability": {
     "last_observed_at": null,
     "available_vms": null,

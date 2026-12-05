@@ -18,19 +18,19 @@
   "pricing": {
     "on_demand": {
       "usd_per_gpu_hr": 5.25,
-      "usd_per_vm_hr": 41.99,
+      "usd_per_vm_hr": 42.0,
       "native": {
         "inr_per_vm_hr": 3905.0,
         "inr_per_gpu_hr": 488.12,
-        "fx_usd_inr": 92.9891,
-        "fx_date": "2026-12-02"
+        "fx_usd_inr": 92.9794,
+        "fx_date": "2026-12-04"
       }
     },
     "committed": [
       {
         "term_months": 3,
         "usd_per_gpu_hr": 5.1,
-        "usd_per_vm_hr": 40.81
+        "usd_per_vm_hr": 40.82
       },
       {
         "term_months": 6,
@@ -39,7 +39,7 @@
       },
       {
         "term_months": 12,
-        "usd_per_gpu_hr": 4.02,
+        "usd_per_gpu_hr": 4.03,
         "usd_per_vm_hr": 32.2
       },
       {
@@ -60,11 +60,11 @@
     {
       "url": "https://www.tatacommunications.com/hubfs/library/documents/Tata%20Communications%20Vayu%20AI%20Cloud%20GPU%20as%20a%20Service.pdf",
       "kind": "page",
-      "fetched_at": "2026-12-03"
+      "fetched_at": "2026-12-05"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-03",
+  "verified_at": "2026-12-05",
   "notes": "Provider plan: GPU.BM.D224.H100SXM.8X.OLU. Bare metal. Price list is INR per instance-hour; USD at the ECB reference rate. vCPU count read from the plan name; RAM is not in the price list.",
   "availability": {
     "last_observed_at": null,
