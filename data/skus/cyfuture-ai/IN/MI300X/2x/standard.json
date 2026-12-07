@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-06"
+      "fetched_at": "2026-12-07"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-06",
+  "verified_at": "2026-12-07",
   "notes": "Provider plan: 2MI300.32v.512m. Rates are INR per instance-hour; USD at the ECB reference rate.",
   "availability": {
     "last_observed_at": null,

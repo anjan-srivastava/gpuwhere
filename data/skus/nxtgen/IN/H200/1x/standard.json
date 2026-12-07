@@ -59,16 +59,16 @@
     {
       "url": "https://speedcloud.nxtgen.com/aiinstances.html",
       "kind": "page",
-      "fetched_at": "2026-12-06"
+      "fetched_at": "2026-12-07"
     },
     {
       "url": "https://speedcloud.nxtgen.com/",
       "kind": "page",
-      "fetched_at": "2026-12-06"
+      "fetched_at": "2026-12-07"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-06",
+  "verified_at": "2026-12-07",
   "form_factor": "sxm",
   "gpu_variant": "h200-sxm",
   "pricing_status": "published",
