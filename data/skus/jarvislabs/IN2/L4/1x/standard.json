@@ -37,7 +37,7 @@
   "pricing_status": "published",
   "price_note": null,
   "availability": {
-    "last_observed_at": "2026-12-06T00:00:19Z",
+    "last_observed_at": "2026-12-07T00:05:58Z",
     "available_vms": 8,
     "available_gpus": 8,
     "spot_available_vms": 8,

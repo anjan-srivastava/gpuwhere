@@ -34,7 +34,7 @@
     "committed": []
   },
   "availability": {
-    "last_observed_at": "2026-12-06T00:00:19Z",
+    "last_observed_at": "2026-12-07T00:05:58Z",
     "available_vms": 0,
     "available_gpus": 0,
     "spot_available_vms": 0,
