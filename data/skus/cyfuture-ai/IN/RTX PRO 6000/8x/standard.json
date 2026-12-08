@@ -17,30 +17,30 @@
   "disk_type": null,
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 2.76,
-      "usd_per_vm_hr": 22.07,
+      "usd_per_gpu_hr": 2.77,
+      "usd_per_vm_hr": 22.13,
       "native": {
         "inr_per_vm_hr": 2052.0,
         "inr_per_gpu_hr": 256.5,
-        "fx_usd_inr": 92.9794,
-        "fx_date": "2026-12-04"
+        "fx_usd_inr": 92.7299,
+        "fx_date": "2026-12-07"
       }
     },
     "committed": [
       {
         "term_months": 1,
         "usd_per_gpu_hr": 2.61,
-        "usd_per_vm_hr": 20.84
+        "usd_per_vm_hr": 20.9
       },
       {
         "term_months": 6,
-        "usd_per_gpu_hr": 2.45,
-        "usd_per_vm_hr": 19.62
+        "usd_per_gpu_hr": 2.46,
+        "usd_per_vm_hr": 19.67
       },
       {
         "term_months": 12,
-        "usd_per_gpu_hr": 2.3,
-        "usd_per_vm_hr": 18.39
+        "usd_per_gpu_hr": 2.31,
+        "usd_per_vm_hr": 18.44
       }
     ]
   },
@@ -51,11 +51,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-07"
+      "fetched_at": "2026-12-08"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-08",
   "notes": "Provider plan: 8RTX PRO 6000.128v.1024m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 128 vCPU / 1024 GB; the table lists 256 vCPU / 512 GB (table used).",
   "availability": {
     "last_observed_at": null,

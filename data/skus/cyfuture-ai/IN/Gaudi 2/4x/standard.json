@@ -18,29 +18,29 @@
   "pricing": {
     "on_demand": {
       "usd_per_gpu_hr": 1.07,
-      "usd_per_vm_hr": 4.27,
+      "usd_per_vm_hr": 4.28,
       "native": {
         "inr_per_vm_hr": 397.0,
         "inr_per_gpu_hr": 99.25,
-        "fx_usd_inr": 92.9794,
-        "fx_date": "2026-12-04"
+        "fx_usd_inr": 92.7299,
+        "fx_date": "2026-12-07"
       }
     },
     "committed": [
       {
         "term_months": 1,
         "usd_per_gpu_hr": 0.85,
-        "usd_per_vm_hr": 3.4
+        "usd_per_vm_hr": 3.41
       },
       {
         "term_months": 6,
         "usd_per_gpu_hr": 0.72,
-        "usd_per_vm_hr": 2.86
+        "usd_per_vm_hr": 2.87
       },
       {
         "term_months": 12,
         "usd_per_gpu_hr": 0.61,
-        "usd_per_vm_hr": 2.43
+        "usd_per_vm_hr": 2.44
       }
     ]
   },
@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-07"
+      "fetched_at": "2026-12-08"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-07",
+  "verified_at": "2026-12-08",
   "notes": "Provider plan: 4xGaudi2.64v.1024m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 64 vCPU / 1024 GB; the table lists 76 vCPU / 1152 GB (table used).",
   "availability": {
     "last_observed_at": null,
