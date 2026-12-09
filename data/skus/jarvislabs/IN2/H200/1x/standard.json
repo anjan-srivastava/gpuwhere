@@ -45,16 +45,16 @@
     {
       "url": "jl gpus --json",
       "kind": "api",
-      "fetched_at": "2026-12-08"
+      "fetched_at": "2026-12-09"
     },
     {
       "url": "https://jarvislabs.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-08"
+      "fetched_at": "2026-12-09"
     }
   ],
   "confidence": "high",
-  "verified_at": "2026-12-08",
+  "verified_at": "2026-12-09",
   "form_factor": "sxm",
   "gpu_variant": "h200-sxm",
   "pricing_status": "published",

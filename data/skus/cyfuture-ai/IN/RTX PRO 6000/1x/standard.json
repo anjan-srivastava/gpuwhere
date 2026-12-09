@@ -22,15 +22,15 @@
       "native": {
         "inr_per_vm_hr": 256.5,
         "inr_per_gpu_hr": 256.5,
-        "fx_usd_inr": 92.7299,
-        "fx_date": "2026-12-07"
+        "fx_usd_inr": 92.5401,
+        "fx_date": "2026-12-08"
       }
     },
     "committed": [
       {
         "term_months": 1,
-        "usd_per_gpu_hr": 2.61,
-        "usd_per_vm_hr": 2.61
+        "usd_per_gpu_hr": 2.62,
+        "usd_per_vm_hr": 2.62
       },
       {
         "term_months": 6,
@@ -51,11 +51,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-08"
+      "fetched_at": "2026-12-09"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-08",
+  "verified_at": "2026-12-09",
   "notes": "Provider plan: 1RTX PRO 6000.16v.128m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 16 vCPU / 128 GB; the table lists 32 vCPU / 64 GB (table used).",
   "availability": {
     "last_observed_at": null,
