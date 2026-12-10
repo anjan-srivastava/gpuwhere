@@ -17,20 +17,20 @@
   "disk_type": "nvme",
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 2.98,
-      "usd_per_vm_hr": 5.97,
+      "usd_per_gpu_hr": 2.99,
+      "usd_per_vm_hr": 5.98,
       "native": {
         "eur_per_vm_hr": 5.5,
         "eur_per_gpu_hr": 2.75,
-        "fx_eur_usd": 1.0846,
-        "fx_date": "2026-12-08"
+        "fx_eur_usd": 1.088,
+        "fx_date": "2026-12-09"
       }
     },
     "committed": [
       {
         "term_months": 1,
-        "usd_per_gpu_hr": 1.63,
-        "usd_per_vm_hr": 3.27
+        "usd_per_gpu_hr": 1.64,
+        "usd_per_vm_hr": 3.28
       }
     ]
   },
@@ -42,16 +42,16 @@
     {
       "url": "https://api.ovh.com/1.0/order/catalog/public/cloud?ovhSubsidiary=IE",
       "kind": "api",
-      "fetched_at": "2026-12-09"
+      "fetched_at": "2026-12-10"
     },
     {
       "url": "https://www.ovhcloud.com/en-ie/public-cloud/prices/",
       "kind": "page",
-      "fetched_at": "2026-12-09"
+      "fetched_at": "2026-12-10"
     }
   ],
   "confidence": "high",
-  "verified_at": "2026-12-09",
+  "verified_at": "2026-12-10",
   "notes": "Provider plan: a100-360. OVHcloud Public Cloud (Europe; also offered in other OVH regions). EUR excl. VAT, converted at the ECB reference rate. Outside India: no India data residency.",
   "availability": {
     "last_observed_at": null,

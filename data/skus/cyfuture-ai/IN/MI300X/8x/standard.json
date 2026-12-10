@@ -18,12 +18,12 @@
   "pricing": {
     "on_demand": {
       "usd_per_gpu_hr": 2.87,
-      "usd_per_vm_hr": 22.96,
+      "usd_per_vm_hr": 22.97,
       "native": {
         "inr_per_vm_hr": 2125.0,
         "inr_per_gpu_hr": 265.62,
-        "fx_usd_inr": 92.5401,
-        "fx_date": "2026-12-08"
+        "fx_usd_inr": 92.4986,
+        "fx_date": "2026-12-09"
       }
     },
     "committed": [
@@ -40,7 +40,7 @@
       {
         "term_months": 12,
         "usd_per_gpu_hr": 1.67,
-        "usd_per_vm_hr": 13.32
+        "usd_per_vm_hr": 13.33
       }
     ]
   },
@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-09"
+      "fetched_at": "2026-12-10"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-09",
+  "verified_at": "2026-12-10",
   "notes": "Provider plan: 8MI300.128v.2048m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 128 vCPU / 2048 GB; the table lists 128 vCPU / 1536 GB (table used).",
   "availability": {
     "last_observed_at": null,

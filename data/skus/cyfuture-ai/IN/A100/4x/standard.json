@@ -22,15 +22,15 @@
       "native": {
         "inr_per_vm_hr": 776.0,
         "inr_per_gpu_hr": 194.0,
-        "fx_usd_inr": 92.5401,
-        "fx_date": "2026-12-08"
+        "fx_usd_inr": 92.4986,
+        "fx_date": "2026-12-09"
       }
     },
     "committed": [
       {
         "term_months": 1,
         "usd_per_gpu_hr": 2.05,
-        "usd_per_vm_hr": 8.21
+        "usd_per_vm_hr": 8.22
       },
       {
         "term_months": 6,
@@ -40,7 +40,7 @@
       {
         "term_months": 12,
         "usd_per_gpu_hr": 1.92,
-        "usd_per_vm_hr": 7.68
+        "usd_per_vm_hr": 7.69
       }
     ]
   },
@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-09"
+      "fetched_at": "2026-12-10"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-09",
+  "verified_at": "2026-12-10",
   "notes": "Provider plan: 4xA100.64v.1024m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 64 vCPU / 1024 GB; the table lists 32 vCPU / 256 GB (table used). Form factor not published; SXM assumed.",
   "availability": {
     "last_observed_at": null,
