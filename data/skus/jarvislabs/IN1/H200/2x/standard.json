@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../../schema/sku.schema.json",
+  "id": "jarvislabs/IN1/H200/2x/standard",
+  "provider": "jarvislabs",
+  "region": "IN1",
+  "status": "active",
+  "gpu": "H200",
+  "gpu_variant": "h200-sxm",
+  "form_factor": "sxm",
+  "shape": "2x",
+  "gpus_per_vm": 2,
+  "variant": "standard",
+  "vram_gb_per_gpu": 141,
+  "vcpus": 56,
+  "ram_gb": 600,
+  "disk_gb": null,
+  "disk_type": null,
+  "pricing": {
+    "on_demand": {
+      "usd_per_gpu_hr": 4.59,
+      "usd_per_vm_hr": 9.18,
+      "native": {
+        "inr_per_gpu_hr_cli": 434.97
+      }
+    },
+    "spot": {
+      "usd_per_gpu_hr": 2.29,
+      "usd_per_vm_hr": 4.58,
+      "notice_sec": null
+    },
+    "committed": []
+  },
+  "billing_model": "hourly",
+  "pricing_status": "published",
+  "residency": "india",
+  "price_note": null,
+  "self_serve": null,
+  "sources": [
+    {
+      "url": "jl gpus --json",
+      "kind": "api",
+      "fetched_at": "2026-12-11"
+    },
+    {
+      "url": "https://jarvislabs.ai/pricing",
+      "kind": "page",
+      "fetched_at": "2026-12-11"
+    }
+  ],
+  "confidence": "high",
+  "verified_at": "2026-12-11",
+  "notes": "USD from jarvislabs.ai/pricing; `jl gpus --json` lists ₹434.97/GPU-hr on-demand, ₹217.08 spot.",
+  "availability": {
+    "last_observed_at": null,
+    "available_vms": null,
+    "available_gpus": null,
+    "spot_available_vms": null,
+    "spot_available_gpus": null,
+    "source": null
+  }
+}

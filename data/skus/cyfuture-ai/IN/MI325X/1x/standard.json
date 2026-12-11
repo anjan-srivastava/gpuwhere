@@ -17,25 +17,25 @@
   "disk_type": null,
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 3.22,
-      "usd_per_vm_hr": 3.22,
+      "usd_per_gpu_hr": 3.21,
+      "usd_per_vm_hr": 3.21,
       "native": {
         "inr_per_vm_hr": 298.0,
         "inr_per_gpu_hr": 298.0,
-        "fx_usd_inr": 92.4986,
-        "fx_date": "2026-12-09"
+        "fx_usd_inr": 92.7764,
+        "fx_date": "2026-12-10"
       }
     },
     "committed": [
       {
         "term_months": 1,
-        "usd_per_gpu_hr": 2.35,
-        "usd_per_vm_hr": 2.35
+        "usd_per_gpu_hr": 2.34,
+        "usd_per_vm_hr": 2.34
       },
       {
         "term_months": 6,
-        "usd_per_gpu_hr": 1.96,
-        "usd_per_vm_hr": 1.96
+        "usd_per_gpu_hr": 1.95,
+        "usd_per_vm_hr": 1.95
       },
       {
         "term_months": 12,
@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-10"
+      "fetched_at": "2026-12-11"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-10",
+  "verified_at": "2026-12-11",
   "notes": "Provider plan: 1xMI325.16v.256m. Rates are INR per instance-hour; USD at the ECB reference rate. Provider lists 192 GB VRAM per GPU; accelerator spec mi325x-oam is 256 GB.",
   "availability": {
     "last_observed_at": null,

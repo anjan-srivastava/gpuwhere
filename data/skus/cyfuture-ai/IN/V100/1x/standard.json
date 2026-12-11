@@ -22,8 +22,8 @@
       "native": {
         "inr_per_vm_hr": 54.0,
         "inr_per_gpu_hr": 54.0,
-        "fx_usd_inr": 92.4986,
-        "fx_date": "2026-12-09"
+        "fx_usd_inr": 92.7764,
+        "fx_date": "2026-12-10"
       }
     },
     "committed": [
@@ -51,11 +51,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-10"
+      "fetched_at": "2026-12-11"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-10",
+  "verified_at": "2026-12-11",
   "notes": "Provider plan: 1V100.16v.256m. Rates are INR per instance-hour; USD at the ECB reference rate. Form factor not published; SXM assumed.",
   "availability": {
     "last_observed_at": null,
