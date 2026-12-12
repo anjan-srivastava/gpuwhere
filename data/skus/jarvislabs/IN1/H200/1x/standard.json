@@ -51,11 +51,11 @@
   "verified_at": "2026-12-11",
   "notes": "USD from jarvislabs.ai/pricing; `jl gpus --json` lists ₹434.97/GPU-hr on-demand, ₹217.08 spot.",
   "availability": {
-    "last_observed_at": null,
-    "available_vms": null,
-    "available_gpus": null,
-    "spot_available_vms": null,
-    "spot_available_gpus": null,
-    "source": null
+    "last_observed_at": "2026-12-12T00:00:22Z",
+    "available_vms": 2,
+    "available_gpus": 2,
+    "spot_available_vms": 2,
+    "spot_available_gpus": 2,
+    "source": "jl gpus --json (workload=vm)"
   }
 }
