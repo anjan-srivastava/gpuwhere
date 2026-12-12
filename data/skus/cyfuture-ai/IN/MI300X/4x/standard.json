@@ -17,30 +17,30 @@
   "disk_type": null,
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 2.89,
-      "usd_per_vm_hr": 11.58,
+      "usd_per_gpu_hr": 2.91,
+      "usd_per_vm_hr": 11.62,
       "native": {
         "inr_per_vm_hr": 1074.0,
         "inr_per_gpu_hr": 268.5,
-        "fx_usd_inr": 92.7764,
-        "fx_date": "2026-12-10"
+        "fx_usd_inr": 92.4251,
+        "fx_date": "2026-12-11"
       }
     },
     "committed": [
       {
         "term_months": 1,
-        "usd_per_gpu_hr": 2.29,
-        "usd_per_vm_hr": 9.15
+        "usd_per_gpu_hr": 2.3,
+        "usd_per_vm_hr": 9.19
       },
       {
         "term_months": 6,
         "usd_per_gpu_hr": 2.04,
-        "usd_per_vm_hr": 8.15
+        "usd_per_vm_hr": 8.18
       },
       {
         "term_months": 12,
-        "usd_per_gpu_hr": 1.68,
-        "usd_per_vm_hr": 6.72
+        "usd_per_gpu_hr": 1.69,
+        "usd_per_vm_hr": 6.74
       }
     ]
   },
@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-11"
+      "fetched_at": "2026-12-12"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-11",
+  "verified_at": "2026-12-12",
   "notes": "Provider plan: 4MI300.64v.1024m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 64 vCPU / 1024 GB; the table lists 64 vCPU / 768 GB (table used).",
   "availability": {
     "last_observed_at": null,

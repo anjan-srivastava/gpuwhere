@@ -20,35 +20,35 @@
   },
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 6.33,
-      "usd_per_vm_hr": 12.66,
+      "usd_per_gpu_hr": 6.36,
+      "usd_per_vm_hr": 12.71,
       "native": {
         "inr_per_vm_hr": 1175.0,
         "inr_per_gpu_hr": 587.5,
-        "fx_usd_inr": 92.7764,
-        "fx_date": "2026-12-10"
+        "fx_usd_inr": 92.4251,
+        "fx_date": "2026-12-11"
       }
     },
     "committed": [
       {
         "term_months": 1,
-        "usd_per_gpu_hr": 5.71,
-        "usd_per_vm_hr": 11.41
+        "usd_per_gpu_hr": 5.73,
+        "usd_per_vm_hr": 11.46
       },
       {
         "term_months": 3,
-        "usd_per_gpu_hr": 5.54,
-        "usd_per_vm_hr": 11.07
+        "usd_per_gpu_hr": 5.56,
+        "usd_per_vm_hr": 11.12
       },
       {
         "term_months": 6,
-        "usd_per_gpu_hr": 5.42,
-        "usd_per_vm_hr": 10.84
+        "usd_per_gpu_hr": 5.44,
+        "usd_per_vm_hr": 10.89
       },
       {
         "term_months": 12,
-        "usd_per_gpu_hr": 5.25,
-        "usd_per_vm_hr": 10.5
+        "usd_per_gpu_hr": 5.27,
+        "usd_per_vm_hr": 10.54
       }
     ]
   },
@@ -64,11 +64,11 @@
     {
       "url": "https://shakticloud.ai/pricing/",
       "kind": "page",
-      "fetched_at": "2026-12-11"
+      "fetched_at": "2026-12-12"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-11",
+  "verified_at": "2026-12-12",
   "form_factor": "sxm",
   "gpu_variant": "h100-sxm5",
   "pricing_status": "published",

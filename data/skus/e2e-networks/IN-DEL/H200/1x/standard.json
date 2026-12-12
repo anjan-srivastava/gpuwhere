@@ -33,15 +33,15 @@
       "native": {
         "inr_per_vm_hr": 88.0,
         "inr_per_gpu_hr": 88.0,
-        "fx_usd_inr": 92.7764,
-        "fx_date": "2026-12-10"
+        "fx_usd_inr": 92.4251,
+        "fx_date": "2026-12-11"
       }
     },
     "committed": [
       {
         "term_months": 3,
-        "usd_per_gpu_hr": 4.99,
-        "usd_per_vm_hr": 4.99
+        "usd_per_gpu_hr": 5.01,
+        "usd_per_vm_hr": 5.01
       }
     ]
   },
@@ -57,16 +57,16 @@
     {
       "url": "https://www.e2enetworks.com/pricing.json",
       "kind": "feed",
-      "fetched_at": "2026-12-11"
+      "fetched_at": "2026-12-12"
     },
     {
       "url": "https://www.e2enetworks.com/gpus/nvidia-h200",
       "kind": "page",
-      "fetched_at": "2026-12-11"
+      "fetched_at": "2026-12-12"
     }
   ],
   "confidence": "high",
-  "verified_at": "2026-12-11",
+  "verified_at": "2026-12-12",
   "form_factor": "sxm",
   "gpu_variant": "h200-sxm",
   "pricing_status": "published",
