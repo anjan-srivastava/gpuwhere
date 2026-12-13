@@ -59,16 +59,16 @@
     {
       "url": "https://speedcloud.nxtgen.com/aiinstances.html",
       "kind": "page",
-      "fetched_at": "2026-12-12"
+      "fetched_at": "2026-12-13"
     },
     {
       "url": "https://speedcloud.nxtgen.com/",
       "kind": "page",
-      "fetched_at": "2026-12-12"
+      "fetched_at": "2026-12-13"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-12",
+  "verified_at": "2026-12-13",
   "form_factor": "pcie",
   "gpu_variant": "l40s-pcie",
   "pricing_status": "published",

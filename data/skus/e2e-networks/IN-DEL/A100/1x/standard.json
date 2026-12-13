@@ -51,16 +51,16 @@
     {
       "url": "https://www.e2enetworks.com/pricing.json",
       "kind": "feed",
-      "fetched_at": "2026-12-12"
+      "fetched_at": "2026-12-13"
     },
     {
       "url": "https://www.e2enetworks.com/gpus/nvidia-a100-80gb",
       "kind": "page",
-      "fetched_at": "2026-12-12"
+      "fetched_at": "2026-12-13"
     }
   ],
   "confidence": "high",
-  "verified_at": "2026-12-12",
+  "verified_at": "2026-12-13",
   "form_factor": "sxm",
   "gpu_variant": "a100-sxm4-80gb",
   "pricing_status": "published",
