@@ -17,30 +17,30 @@
   "disk_type": null,
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 2.96,
-      "usd_per_vm_hr": 2.96,
+      "usd_per_gpu_hr": 2.97,
+      "usd_per_vm_hr": 2.97,
       "native": {
         "inr_per_vm_hr": 274.0,
         "inr_per_gpu_hr": 274.0,
-        "fx_usd_inr": 92.4251,
-        "fx_date": "2026-12-11"
+        "fx_usd_inr": 92.1936,
+        "fx_date": "2026-12-14"
       }
     },
     "committed": [
       {
         "term_months": 1,
-        "usd_per_gpu_hr": 2.37,
-        "usd_per_vm_hr": 2.37
+        "usd_per_gpu_hr": 2.38,
+        "usd_per_vm_hr": 2.38
       },
       {
         "term_months": 6,
-        "usd_per_gpu_hr": 2.13,
-        "usd_per_vm_hr": 2.13
+        "usd_per_gpu_hr": 2.14,
+        "usd_per_vm_hr": 2.14
       },
       {
         "term_months": 12,
-        "usd_per_gpu_hr": 1.77,
-        "usd_per_vm_hr": 1.77
+        "usd_per_gpu_hr": 1.78,
+        "usd_per_vm_hr": 1.78
       }
     ]
   },
@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-14"
+      "fetched_at": "2026-12-15"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-14",
+  "verified_at": "2026-12-15",
   "notes": "Provider plan: 1MI300.16v.256m. Rates are INR per instance-hour; USD at the ECB reference rate.",
   "availability": {
     "last_observed_at": null,

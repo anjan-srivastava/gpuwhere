@@ -25,8 +25,8 @@
       "native": {
         "inr_per_vm_hr": 147.0,
         "inr_per_gpu_hr": 147.0,
-        "fx_usd_inr": 92.4251,
-        "fx_date": "2026-12-11"
+        "fx_usd_inr": 92.1936,
+        "fx_date": "2026-12-14"
       }
     },
     "committed": [
@@ -59,16 +59,16 @@
     {
       "url": "https://speedcloud.nxtgen.com/aiinstances.html",
       "kind": "page",
-      "fetched_at": "2026-12-14"
+      "fetched_at": "2026-12-15"
     },
     {
       "url": "https://speedcloud.nxtgen.com/",
       "kind": "page",
-      "fetched_at": "2026-12-14"
+      "fetched_at": "2026-12-15"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-14",
+  "verified_at": "2026-12-15",
   "form_factor": "pcie",
   "gpu_variant": "l40s-pcie",
   "pricing_status": "published",
