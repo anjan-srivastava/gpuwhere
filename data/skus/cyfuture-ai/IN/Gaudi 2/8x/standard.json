@@ -17,30 +17,30 @@
   "disk_type": null,
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 1.06,
-      "usd_per_vm_hr": 8.51,
+      "usd_per_gpu_hr": 1.07,
+      "usd_per_vm_hr": 8.53,
       "native": {
         "inr_per_vm_hr": 785.0,
         "inr_per_gpu_hr": 98.12,
-        "fx_usd_inr": 92.1936,
-        "fx_date": "2026-12-14"
+        "fx_usd_inr": 91.9952,
+        "fx_date": "2026-12-15"
       }
     },
     "committed": [
       {
         "term_months": 1,
         "usd_per_gpu_hr": 0.85,
-        "usd_per_vm_hr": 6.78
+        "usd_per_vm_hr": 6.79
       },
       {
         "term_months": 6,
-        "usd_per_gpu_hr": 0.71,
-        "usd_per_vm_hr": 5.72
+        "usd_per_gpu_hr": 0.72,
+        "usd_per_vm_hr": 5.73
       },
       {
         "term_months": 12,
         "usd_per_gpu_hr": 0.61,
-        "usd_per_vm_hr": 4.85
+        "usd_per_vm_hr": 4.86
       }
     ]
   },
@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-15"
+      "fetched_at": "2026-12-16"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-15",
+  "verified_at": "2026-12-16",
   "notes": "Provider plan: 8xGaudi2.128v.2048m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 128 vCPU / 2048 GB; the table lists 152 vCPU / 2304 GB (table used).",
   "availability": {
     "last_observed_at": null,

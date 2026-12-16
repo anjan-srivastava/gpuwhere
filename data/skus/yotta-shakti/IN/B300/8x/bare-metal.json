@@ -23,28 +23,28 @@
     "committed": [
       {
         "term_months": 12,
-        "usd_per_gpu_hr": 14.43,
-        "usd_per_vm_hr": 115.41
+        "usd_per_gpu_hr": 14.46,
+        "usd_per_vm_hr": 115.66
       },
       {
         "term_months": 24,
-        "usd_per_gpu_hr": 12.37,
-        "usd_per_vm_hr": 98.92
+        "usd_per_gpu_hr": 12.39,
+        "usd_per_vm_hr": 99.14
       },
       {
         "term_months": 36,
-        "usd_per_gpu_hr": 9.79,
-        "usd_per_vm_hr": 78.36
+        "usd_per_gpu_hr": 9.82,
+        "usd_per_vm_hr": 78.53
       },
       {
         "term_months": 48,
-        "usd_per_gpu_hr": 8.24,
-        "usd_per_vm_hr": 65.95
+        "usd_per_gpu_hr": 8.26,
+        "usd_per_vm_hr": 66.09
       },
       {
         "term_months": 60,
-        "usd_per_gpu_hr": 6.69,
-        "usd_per_vm_hr": 53.54
+        "usd_per_gpu_hr": 6.71,
+        "usd_per_vm_hr": 53.65
       }
     ]
   },
@@ -54,11 +54,11 @@
     {
       "url": "https://shakticloud.ai/pricing/",
       "kind": "page",
-      "fetched_at": "2026-12-15"
+      "fetched_at": "2026-12-16"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-15",
+  "verified_at": "2026-12-16",
   "notes": "Provider plan: 8 x HGX B300. Bare metal. Price is ₹ per GPU-hour by term; no hourly on-demand bare metal. Ingress/egress and BlueField-3 DPU included; InfiniBand charged separately.",
   "availability": {
     "last_observed_at": null,
