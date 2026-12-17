@@ -22,8 +22,8 @@
       "native": {
         "inr_per_vm_hr": 200.0,
         "inr_per_gpu_hr": 100.0,
-        "fx_usd_inr": 91.9952,
-        "fx_date": "2026-12-15"
+        "fx_usd_inr": 92.095,
+        "fx_date": "2026-12-16"
       }
     },
     "committed": [
@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-16"
+      "fetched_at": "2026-12-17"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-16",
+  "verified_at": "2026-12-17",
   "notes": "Provider plan: 2xGaudi2.32v.512m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 32 vCPU / 512 GB; the table lists 38 vCPU / 576 GB (table used).",
   "availability": {
     "last_observed_at": null,

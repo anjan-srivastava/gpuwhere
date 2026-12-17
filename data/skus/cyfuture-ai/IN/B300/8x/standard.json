@@ -24,17 +24,17 @@
       {
         "term_months": 1,
         "usd_per_gpu_hr": 4.13,
-        "usd_per_vm_hr": 33.05
+        "usd_per_vm_hr": 33.01
       },
       {
         "term_months": 6,
         "usd_per_gpu_hr": 3.87,
-        "usd_per_vm_hr": 30.98
+        "usd_per_vm_hr": 30.95
       },
       {
         "term_months": 12,
-        "usd_per_gpu_hr": 3.1,
-        "usd_per_vm_hr": 24.78
+        "usd_per_gpu_hr": 3.09,
+        "usd_per_vm_hr": 24.76
       }
     ]
   },
@@ -45,11 +45,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-16"
+      "fetched_at": "2026-12-17"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-16",
+  "verified_at": "2026-12-17",
   "notes": "Provider plan: 8B300.256v.2046m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 256 vCPU / 2046 GB; the table lists 256 vCPU / 2048 GB (table used).",
   "availability": {
     "last_observed_at": null,

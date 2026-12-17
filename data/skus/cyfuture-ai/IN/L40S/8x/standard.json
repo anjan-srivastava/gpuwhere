@@ -18,12 +18,12 @@
   "pricing": {
     "on_demand": {
       "usd_per_gpu_hr": 1.3,
-      "usd_per_vm_hr": 10.44,
+      "usd_per_vm_hr": 10.42,
       "native": {
         "inr_per_vm_hr": 960.0,
         "inr_per_gpu_hr": 120.0,
-        "fx_usd_inr": 91.9952,
-        "fx_date": "2026-12-15"
+        "fx_usd_inr": 92.095,
+        "fx_date": "2026-12-16"
       }
     },
     "committed": [
@@ -35,7 +35,7 @@
       {
         "term_months": 6,
         "usd_per_gpu_hr": 0.7,
-        "usd_per_vm_hr": 5.58
+        "usd_per_vm_hr": 5.57
       },
       {
         "term_months": 12,
@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-16"
+      "fetched_at": "2026-12-17"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-16",
+  "verified_at": "2026-12-17",
   "notes": "Provider plan: 8L40S.64v.2048m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 64 vCPU / 2048 GB; the table lists 64 vCPU / 1536 GB (table used). Provider lists 192 GB VRAM per GPU; accelerator spec l40s-pcie is 48 GB.",
   "availability": {
     "last_observed_at": null,
