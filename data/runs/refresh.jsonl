@@ -460,3 +460,5 @@
 {"counts":{"changed":22,"failed":0,"new":0,"packages":24,"price_rows":22,"retired":0,"stale":0,"unchanged":2},"duration_sec":1.15,"error":null,"job":"pricing","provider":"nebius","status":"ok","ts":"2026-12-17T00:07:03Z"}
 {"counts":{"changed":0,"failed":0,"new":0,"packages":39,"price_rows":0,"retired":0,"stale":0,"unchanged":39},"duration_sec":1.34,"error":null,"job":"pricing","provider":"verda","status":"ok","ts":"2026-12-17T00:07:04Z"}
 {"counts":{"changed":0,"failed":0,"new":0,"packages":28,"price_rows":0,"retired":0,"stale":0,"unchanged":28},"duration_sec":1.16,"error":null,"job":"pricing","provider":"hyperstack","status":"ok","ts":"2026-12-17T00:07:05Z"}
+{"counts":{"matched_skus":32,"observations":32,"skipped":0,"unmatched":0,"written":1},"duration_sec":2.33,"error":null,"job":"availability","provider":"jarvislabs","status":"ok","ts":"2026-12-18T00:00:37Z"}
+{"counts":{"matched_skus":6,"observations":6,"skipped":0,"unmatched":0,"written":1},"duration_sec":3.14,"error":null,"job":"availability","provider":"nxtgen","status":"ok","ts":"2026-12-18T00:00:41Z"}
