@@ -17,40 +17,40 @@
   "disk_type": null,
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 4.9,
-      "usd_per_vm_hr": 9.79,
+      "usd_per_gpu_hr": 4.89,
+      "usd_per_vm_hr": 9.77,
       "native": {
         "inr_per_vm_hr": 902.0,
         "inr_per_gpu_hr": 451.0,
-        "fx_usd_inr": 92.095,
-        "fx_date": "2026-12-16"
+        "fx_usd_inr": 92.3014,
+        "fx_date": "2026-12-17"
       }
     },
     "committed": [
       {
         "term_months": 3,
-        "usd_per_gpu_hr": 4.76,
-        "usd_per_vm_hr": 9.52
+        "usd_per_gpu_hr": 4.75,
+        "usd_per_vm_hr": 9.5
       },
       {
         "term_months": 6,
-        "usd_per_gpu_hr": 4.22,
-        "usd_per_vm_hr": 8.45
+        "usd_per_gpu_hr": 4.21,
+        "usd_per_vm_hr": 8.43
       },
       {
         "term_months": 12,
-        "usd_per_gpu_hr": 3.76,
-        "usd_per_vm_hr": 7.51
+        "usd_per_gpu_hr": 3.75,
+        "usd_per_vm_hr": 7.5
       },
       {
         "term_months": 36,
-        "usd_per_gpu_hr": 3.56,
-        "usd_per_vm_hr": 7.11
+        "usd_per_gpu_hr": 3.55,
+        "usd_per_vm_hr": 7.1
       },
       {
         "term_months": 48,
-        "usd_per_gpu_hr": 3.38,
-        "usd_per_vm_hr": 6.76
+        "usd_per_gpu_hr": 3.37,
+        "usd_per_vm_hr": 6.75
       }
     ]
   },
@@ -60,11 +60,11 @@
     {
       "url": "https://www.tatacommunications.com/hubfs/library/documents/Tata%20Communications%20Vayu%20AI%20Cloud%20GPU%20as%20a%20Service.pdf",
       "kind": "page",
-      "fetched_at": "2026-12-17"
+      "fetched_at": "2026-12-18"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-17",
+  "verified_at": "2026-12-18",
   "notes": "Provider plan: GPU.E48.H200NVL.2X.OLU. VM. Price list is INR per instance-hour; USD at the ECB reference rate. vCPU count read from the plan name; RAM is not in the price list.",
   "availability": {
     "last_observed_at": null,

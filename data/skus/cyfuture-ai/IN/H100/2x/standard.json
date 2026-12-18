@@ -18,29 +18,29 @@
   "pricing": {
     "on_demand": {
       "usd_per_gpu_hr": 3.53,
-      "usd_per_vm_hr": 7.07,
+      "usd_per_vm_hr": 7.05,
       "native": {
         "inr_per_vm_hr": 651.0,
         "inr_per_gpu_hr": 325.5,
-        "fx_usd_inr": 92.095,
-        "fx_date": "2026-12-16"
+        "fx_usd_inr": 92.3014,
+        "fx_date": "2026-12-17"
       }
     },
     "committed": [
       {
         "term_months": 1,
-        "usd_per_gpu_hr": 3.15,
-        "usd_per_vm_hr": 6.3
+        "usd_per_gpu_hr": 3.14,
+        "usd_per_vm_hr": 6.28
       },
       {
         "term_months": 6,
-        "usd_per_gpu_hr": 2.77,
-        "usd_per_vm_hr": 5.54
+        "usd_per_gpu_hr": 2.76,
+        "usd_per_vm_hr": 5.53
       },
       {
         "term_months": 12,
         "usd_per_gpu_hr": 2.28,
-        "usd_per_vm_hr": 4.56
+        "usd_per_vm_hr": 4.55
       }
     ]
   },
@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-17"
+      "fetched_at": "2026-12-18"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-17",
+  "verified_at": "2026-12-18",
   "notes": "Provider plan: 2H100.32v.512m SXM. Rates are INR per instance-hour; USD at the ECB reference rate.",
   "availability": {
     "last_observed_at": null,
