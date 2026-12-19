@@ -21,12 +21,12 @@
   "pricing": {
     "on_demand": {
       "usd_per_gpu_hr": 2.72,
-      "usd_per_vm_hr": 21.78,
+      "usd_per_vm_hr": 21.77,
       "native": {
         "inr_per_vm_hr": 2010.0,
         "inr_per_gpu_hr": 251.25,
-        "fx_usd_inr": 92.3014,
-        "fx_date": "2026-12-17"
+        "fx_usd_inr": 92.3141,
+        "fx_date": "2026-12-18"
       }
     },
     "committed": [
@@ -59,16 +59,16 @@
     {
       "url": "https://speedcloud.nxtgen.com/aiinstances.html",
       "kind": "page",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     },
     {
       "url": "https://speedcloud.nxtgen.com/",
       "kind": "page",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-18",
+  "verified_at": "2026-12-19",
   "form_factor": "generic",
   "gpu_variant": "mi325x-oam",
   "pricing_status": "published",

@@ -20,13 +20,13 @@
   },
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 6.37,
+      "usd_per_gpu_hr": 6.36,
       "usd_per_vm_hr": 12.73,
       "native": {
         "inr_per_vm_hr": 1175.0,
         "inr_per_gpu_hr": 587.5,
-        "fx_usd_inr": 92.3014,
-        "fx_date": "2026-12-17"
+        "fx_usd_inr": 92.3141,
+        "fx_date": "2026-12-18"
       }
     },
     "committed": [
@@ -37,7 +37,7 @@
       },
       {
         "term_months": 3,
-        "usd_per_gpu_hr": 5.57,
+        "usd_per_gpu_hr": 5.56,
         "usd_per_vm_hr": 11.13
       },
       {
@@ -48,7 +48,7 @@
       {
         "term_months": 12,
         "usd_per_gpu_hr": 5.28,
-        "usd_per_vm_hr": 10.56
+        "usd_per_vm_hr": 10.55
       }
     ]
   },
@@ -64,11 +64,11 @@
     {
       "url": "https://shakticloud.ai/pricing/",
       "kind": "page",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-18",
+  "verified_at": "2026-12-19",
   "form_factor": "sxm",
   "gpu_variant": "h100-sxm5",
   "pricing_status": "published",

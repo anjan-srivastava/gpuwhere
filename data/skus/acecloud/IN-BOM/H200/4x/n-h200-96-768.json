@@ -17,15 +17,15 @@
   "disk_type": null,
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 4.88,
-      "usd_per_vm_hr": 19.5
+      "usd_per_gpu_hr": 3.9,
+      "usd_per_vm_hr": 15.6,
+      "native": {
+        "published_month_usd": 11386.0,
+        "published_per": "vm",
+        "derivation": "monthly/730h"
+      }
     },
     "committed": [
-      {
-        "term_months": 1,
-        "usd_per_gpu_hr": 3.9,
-        "usd_per_vm_hr": 15.6
-      },
       {
         "term_months": 6,
         "usd_per_gpu_hr": 3.7,
@@ -44,12 +44,12 @@
     {
       "url": "https://acecloud.ai/pricing/linux/usd/mumbai/nvidia-h200-nvl/",
       "kind": "page",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-18",
-  "notes": "Provider plan: N.H200.96.768. AceCloud's rate card lists this package, but the console flavour list (/api/v1/cloud/flavors, checked 2026-11-09) does not offer it, so it is not self-serve. No stock counts are published for any AceCloud GPU.",
+  "verified_at": "2026-12-19",
+  "notes": "Provider plan: N.H200.96.768. Hourly billing not offered for this flavour in Mumbai. AceCloud's rate card lists this package, but the console flavour list (/api/v1/cloud/flavors, checked 2026-11-09) does not offer it, so it is not self-serve. No stock counts are published for any AceCloud GPU. No hourly rate published; on_demand is derived from the published monthly price (monthly/730h) and is not directly comparable with true hourly rates.",
   "availability": {
     "last_observed_at": null,
     "available_vms": null,
@@ -58,7 +58,7 @@
     "spot_available_gpus": null,
     "source": null
   },
-  "billing_model": "hourly",
+  "billing_model": "monthly",
   "residency": "india",
   "self_serve": false
 }

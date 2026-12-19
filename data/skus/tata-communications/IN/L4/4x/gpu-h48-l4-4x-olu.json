@@ -22,8 +22,8 @@
       "native": {
         "inr_per_vm_hr": 429.0,
         "inr_per_gpu_hr": 107.25,
-        "fx_usd_inr": 92.3014,
-        "fx_date": "2026-12-17"
+        "fx_usd_inr": 92.3141,
+        "fx_date": "2026-12-18"
       }
     },
     "committed": [
@@ -60,11 +60,11 @@
     {
       "url": "https://www.tatacommunications.com/hubfs/library/documents/Tata%20Communications%20Vayu%20AI%20Cloud%20GPU%20as%20a%20Service.pdf",
       "kind": "page",
-      "fetched_at": "2026-12-18"
+      "fetched_at": "2026-12-19"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-18",
+  "verified_at": "2026-12-19",
   "notes": "Provider plan: GPU.H48.L4.4X.OLU. VM. Price list is INR per instance-hour; USD at the ECB reference rate. vCPU count read from the plan name; RAM is not in the price list.",
   "availability": {
     "last_observed_at": null,
