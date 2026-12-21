@@ -21,8 +21,8 @@
       "usd_per_vm_hr": 76.0
     },
     "spot": {
-      "usd_per_gpu_hr": 5.82,
-      "usd_per_vm_hr": 46.58,
+      "usd_per_gpu_hr": 4.59,
+      "usd_per_vm_hr": 36.7,
       "notice_sec": null
     },
     "committed": []
@@ -36,17 +36,17 @@
     {
       "url": "https://nebius.com/prices",
       "kind": "page",
-      "fetched_at": "2026-12-20"
+      "fetched_at": "2026-12-21"
     },
     {
       "url": "https://api.nebius.cloud/billing/v1alpha1/spot-price?pageSize=100",
       "kind": "api",
-      "fetched_at": "2026-12-20"
+      "fetched_at": "2026-12-21"
     }
   ],
   "confidence": "high",
-  "verified_at": "2026-12-20",
-  "notes": "Provider plan: NVIDIA HGX B300 8x. Per GPU-hour on-demand; vCPU/RAM are per GPU. Region and shape list from the signed-in capacity dashboard (2026-11-09); the price list is per platform. Outside India: no India data residency; consider only for burst/non-regulated workloads. Spot 5.82 USD/GPU-hr from Nebius' public spot-price API (snapshot 2026-12-19T23:57:34.207291Z); preemptible and dynamic — an observation, not a rate card.",
+  "verified_at": "2026-12-21",
+  "notes": "Provider plan: NVIDIA HGX B300 8x. Per GPU-hour on-demand; vCPU/RAM are per GPU. Region and shape list from the signed-in capacity dashboard (2026-11-09); the price list is per platform. Outside India: no India data residency; consider only for burst/non-regulated workloads. Spot 4.59 USD/GPU-hr from Nebius' public spot-price API (snapshot 2026-12-20T23:57:40.270883Z); preemptible and dynamic — an observation, not a rate card.",
   "availability": {
     "last_observed_at": null,
     "available_vms": null,
