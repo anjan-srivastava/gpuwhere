@@ -21,29 +21,29 @@
   "pricing": {
     "on_demand": {
       "usd_per_gpu_hr": 3.08,
-      "usd_per_vm_hr": 24.65,
+      "usd_per_vm_hr": 24.64,
       "native": {
         "inr_per_vm_hr": 2276.0,
         "inr_per_gpu_hr": 284.5,
-        "fx_usd_inr": 92.3141,
-        "fx_date": "2026-12-18"
+        "fx_usd_inr": 92.3751,
+        "fx_date": "2026-12-21"
       }
     },
     "committed": [
       {
         "term_months": 1,
-        "usd_per_gpu_hr": 2.47,
-        "usd_per_vm_hr": 19.73
+        "usd_per_gpu_hr": 2.46,
+        "usd_per_vm_hr": 19.71
       },
       {
         "term_months": 6,
-        "usd_per_gpu_hr": 2.47,
-        "usd_per_vm_hr": 19.73
+        "usd_per_gpu_hr": 2.46,
+        "usd_per_vm_hr": 19.71
       },
       {
         "term_months": 12,
         "usd_per_gpu_hr": 1.97,
-        "usd_per_vm_hr": 15.78
+        "usd_per_vm_hr": 15.77
       }
     ]
   },
@@ -59,16 +59,16 @@
     {
       "url": "https://speedcloud.nxtgen.com/aiinstances.html",
       "kind": "page",
-      "fetched_at": "2026-12-21"
+      "fetched_at": "2026-12-22"
     },
     {
       "url": "https://speedcloud.nxtgen.com/",
       "kind": "page",
-      "fetched_at": "2026-12-21"
+      "fetched_at": "2026-12-22"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-22",
   "form_factor": "sxm",
   "gpu_variant": "h200-sxm",
   "pricing_status": "published",
