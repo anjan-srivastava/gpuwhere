@@ -22,8 +22,8 @@
       "native": {
         "inr_per_vm_hr": 513.0,
         "inr_per_gpu_hr": 256.5,
-        "fx_usd_inr": 92.7947,
-        "fx_date": "2026-12-22"
+        "fx_usd_inr": 92.8498,
+        "fx_date": "2026-12-23"
       }
     },
     "committed": [
@@ -40,7 +40,7 @@
       {
         "term_months": 12,
         "usd_per_gpu_hr": 2.3,
-        "usd_per_vm_hr": 4.61
+        "usd_per_vm_hr": 4.6
       }
     ]
   },
@@ -51,11 +51,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-23"
+      "fetched_at": "2026-12-24"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-23",
+  "verified_at": "2026-12-24",
   "notes": "Provider plan: 2RTX PRO 6000.32v.256m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 32 vCPU / 256 GB; the table lists 64 vCPU / 128 GB (table used).",
   "availability": {
     "last_observed_at": null,

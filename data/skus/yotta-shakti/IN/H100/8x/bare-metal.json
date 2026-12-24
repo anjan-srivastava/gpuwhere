@@ -18,29 +18,29 @@
   "pricing": {
     "on_demand": {
       "usd_per_gpu_hr": 4.61,
-      "usd_per_vm_hr": 36.9,
+      "usd_per_vm_hr": 36.88,
       "native": {
         "inr_per_vm_hr": 3424.0,
         "inr_per_gpu_hr": 428.0,
-        "fx_usd_inr": 92.7947,
-        "fx_date": "2026-12-22"
+        "fx_usd_inr": 92.8498,
+        "fx_date": "2026-12-23"
       }
     },
     "committed": [
       {
         "term_months": 6,
-        "usd_per_gpu_hr": 4.1,
-        "usd_per_vm_hr": 32.76
+        "usd_per_gpu_hr": 4.09,
+        "usd_per_vm_hr": 32.74
       },
       {
         "term_months": 12,
         "usd_per_gpu_hr": 3.79,
-        "usd_per_vm_hr": 30.35
+        "usd_per_vm_hr": 30.33
       },
       {
         "term_months": 24,
         "usd_per_gpu_hr": 3.38,
-        "usd_per_vm_hr": 27.07
+        "usd_per_vm_hr": 27.05
       }
     ]
   },
@@ -50,11 +50,11 @@
     {
       "url": "https://shakticloud.ai/pricing/",
       "kind": "page",
-      "fetched_at": "2026-12-23"
+      "fetched_at": "2026-12-24"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-23",
+  "verified_at": "2026-12-24",
   "notes": "Provider plan: 8 x HGX H100 (640 GB GPU Memory). Bare metal. Price is ₹ per GPU-hour by term; no hourly on-demand bare metal. Ingress/egress and BlueField-3 DPU included; InfiniBand charged separately. on_demand is the monthly-term rate (shortest term offered). Calculator JSON sales_price implies ₹200/GPU-hr; page lists ₹428 (page used).",
   "availability": {
     "last_observed_at": null,

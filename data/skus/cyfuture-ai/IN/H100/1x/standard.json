@@ -20,13 +20,13 @@
   },
   "pricing": {
     "on_demand": {
-      "usd_per_gpu_hr": 3.55,
-      "usd_per_vm_hr": 3.55,
+      "usd_per_gpu_hr": 3.54,
+      "usd_per_vm_hr": 3.54,
       "native": {
         "inr_per_vm_hr": 329.0,
         "inr_per_gpu_hr": 329.0,
-        "fx_usd_inr": 92.7947,
-        "fx_date": "2026-12-22"
+        "fx_usd_inr": 92.8498,
+        "fx_date": "2026-12-23"
       }
     },
     "committed": [
@@ -59,11 +59,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-23"
+      "fetched_at": "2026-12-24"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-23",
+  "verified_at": "2026-12-24",
   "form_factor": "sxm",
   "gpu_variant": "h100-sxm5",
   "pricing_status": "published",

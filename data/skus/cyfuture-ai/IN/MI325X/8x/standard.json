@@ -18,29 +18,29 @@
   "pricing": {
     "on_demand": {
       "usd_per_gpu_hr": 3.11,
-      "usd_per_vm_hr": 24.9,
+      "usd_per_vm_hr": 24.89,
       "native": {
         "inr_per_vm_hr": 2311.0,
         "inr_per_gpu_hr": 288.88,
-        "fx_usd_inr": 92.7947,
-        "fx_date": "2026-12-22"
+        "fx_usd_inr": 92.8498,
+        "fx_date": "2026-12-23"
       }
     },
     "committed": [
       {
         "term_months": 1,
-        "usd_per_gpu_hr": 2.25,
-        "usd_per_vm_hr": 17.96
+        "usd_per_gpu_hr": 2.24,
+        "usd_per_vm_hr": 17.95
       },
       {
         "term_months": 6,
         "usd_per_gpu_hr": 1.85,
-        "usd_per_vm_hr": 14.79
+        "usd_per_vm_hr": 14.78
       },
       {
         "term_months": 12,
         "usd_per_gpu_hr": 1.52,
-        "usd_per_vm_hr": 12.2
+        "usd_per_vm_hr": 12.19
       }
     ]
   },
@@ -50,11 +50,11 @@
     {
       "url": "https://cyfuture.ai/pricing",
       "kind": "page",
-      "fetched_at": "2026-12-23"
+      "fetched_at": "2026-12-24"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-23",
+  "verified_at": "2026-12-24",
   "notes": "Provider plan: 8xMI325.128v.2048m. Rates are INR per instance-hour; USD at the ECB reference rate. Plan name implies 128 vCPU / 2048 GB; the table lists 128 vCPU / 1536 GB (table used). Provider lists 192 GB VRAM per GPU; accelerator spec mi325x-oam is 256 GB.",
   "availability": {
     "last_observed_at": null,
