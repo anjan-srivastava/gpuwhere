@@ -40,11 +40,11 @@
     {
       "url": "https://neysa.ai/pricing/",
       "kind": "page",
-      "fetched_at": "2026-12-24"
+      "fetched_at": "2026-12-25"
     }
   ],
   "confidence": "medium",
-  "verified_at": "2026-12-24",
+  "verified_at": "2026-12-25",
   "form_factor": "pcie",
   "notes": "NVIDIA RTX Pro 6000 managed VM; pricing on request.",
   "billing_model": null,

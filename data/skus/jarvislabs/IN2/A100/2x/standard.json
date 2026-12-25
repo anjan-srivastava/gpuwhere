@@ -3,7 +3,7 @@
   "id": "jarvislabs/IN2/A100/2x/standard",
   "provider": "jarvislabs",
   "region": "IN2",
-  "status": "active",
+  "status": "retired",
   "gpu": "A100",
   "gpu_variant": "a100-sxm4-80gb",
   "form_factor": "sxm",
@@ -46,7 +46,7 @@
   ],
   "confidence": "high",
   "verified_at": "2026-12-24",
-  "notes": "USD from jarvislabs.ai/pricing; `jl gpus --json` lists ₹140.94/GPU-hr on-demand, ₹84.24 spot. Form factor not published; SXM assumed.",
+  "notes": "USD from jarvislabs.ai/pricing; `jl gpus --json` lists ₹140.94/GPU-hr on-demand, ₹84.24 spot. Form factor not published; SXM assumed. Retired 2026-12-25 by pricing refresh: superseded by the jarvislabs scraper's A100 2x package(s) from the current official source.",
   "availability": {
     "last_observed_at": "2026-12-24T00:00:27Z",
     "available_vms": 0,
