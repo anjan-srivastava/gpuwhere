@@ -48,7 +48,7 @@
     ]
   },
   "availability": {
-    "last_observed_at": "2026-12-29T00:00:26Z",
+    "last_observed_at": "2026-12-30T00:00:28Z",
     "available_vms": null,
     "available_gpus": null,
     "spot_available_vms": null,
